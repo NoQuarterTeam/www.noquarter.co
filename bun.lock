@@ -19,7 +19,7 @@
         "encoding": "0.1.15",
         "leva": "0.10.1",
         "lucide-react": "^0.577.0",
-        "match-sorter": "8.4.8",
+        "match-sorter": "8.4.10",
         "next": "^15.4.0-canary.129",
         "react": "19.3.1",
         "react-dom": "19.3.1",
@@ -544,7 +544,7 @@
 
     "magic-string": ["magic-string@0.30.17", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.5.0" } }, "sha512-sNPKHvyjVf7gyjwS4xGTaW/mCnF8wnjtifKBEhxfZ7E/S8tQ0rssrwGNn6q8JH/ohItJfSQp9mBtQYuTlH5QnA=="],
 
-    "match-sorter": ["match-sorter@8.4.8", "", { "dependencies": { "remove-accents": "0.5.0" } }, "sha512-HOgo2To/JVR7DMooCvOavR7xIuzSAi46vZ+tcc4Ea3ZRu2mvlv80ZT5uANK5w5Dd0/LX3jyaYyTxMhsgv2Lq/Q=="],
+    "match-sorter": ["match-sorter@8.4.10", "", { "dependencies": { "remove-accents": "0.5.0" } }, "sha512-7aAKrlPG3v2b6jrslJrKsgUzIwgX5XbwZl/Cgg/spdJNQSZhw1feWwpsrb5iIx7mDqDJpitqqf4deE3BTNmumw=="],
 
     "math-intrinsics": ["math-intrinsics@1.1.0", "", {}, "sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g=="],
 
